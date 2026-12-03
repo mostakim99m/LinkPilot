@@ -33,6 +33,8 @@ Requires Windows 10 or 11.
 
 Run **Actions › Build Windows › Run workflow** (version from the `VERSION` file). To build locally, run `build.bat` — it uses the C# compiler built into Windows.
 
+You can also upload a `.zip` of the updated source to the repo root (**Add file › Upload files**): it is unpacked into the repo, built and released automatically. Bump the version first.
+
 ---
 
 Developed by **Mostakim Alam**
