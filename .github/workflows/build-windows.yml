@@ -146,10 +146,12 @@ jobs:
           name: LinkPilot ${{ steps.ver.outputs.version }}
           overwrite_files: true
           body: |
-            **LinkPilot-Setup-${{ steps.ver.outputs.version }}.exe** - installer (no admin rights needed). Tick "Set LinkPilot as the default browser" on the last page.
-            **LinkPilot-Portable-${{ steps.ver.outputs.version }}.zip** - unzip to where it will stay and run `register.bat`.
+            Opens links in the browser that is already open instead of always using one default browser.
 
-            Windows SmartScreen may warn because the app is not code-signed: *More info > Run anyway*.
+            - **LinkPilot-Setup-${{ steps.ver.outputs.version }}.exe** — installer (no admin rights needed). Tick "Set LinkPilot as the default browser" on the last page.
+            - **LinkPilot-Portable-${{ steps.ver.outputs.version }}.zip** — unzip to where it will stay and run `register.bat`.
+
+            Windows SmartScreen may warn because the app is not code-signed: *More info › Run anyway*.
           files: |
             dist/LinkPilot-Setup-*.exe
             dist/LinkPilot-Portable-*.zip
