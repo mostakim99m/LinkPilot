@@ -12,7 +12,7 @@
 #   - or push a tag like v1.0.1 -> same, Release included
 #
 # The version comes from the VERSION file.
-# Developed by Md Mostakim Alam
+# Developed by Mostakim Alam
 
 name: Build Windows
 
@@ -101,8 +101,8 @@ jobs:
           @"
           [assembly: System.Reflection.AssemblyTitle("LinkPilot")]
           [assembly: System.Reflection.AssemblyProduct("LinkPilot")]
-          [assembly: System.Reflection.AssemblyCompany("Md Mostakim Alam")]
-          [assembly: System.Reflection.AssemblyCopyright("Copyright (c) 2026 Md Mostakim Alam")]
+          [assembly: System.Reflection.AssemblyCompany("Mostakim Alam")]
+          [assembly: System.Reflection.AssemblyCopyright("Copyright (c) 2026 Mostakim Alam")]
           [assembly: System.Reflection.AssemblyVersion("$v.0")]
           [assembly: System.Reflection.AssemblyFileVersion("$v.0")]
           "@ | Set-Content dist\AssemblyInfo.cs

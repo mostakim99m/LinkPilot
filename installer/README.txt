@@ -11,4 +11,4 @@ To remove: double-click uninstall.bat, then pick a new default browser in Settin
 
 Needs .NET Framework 4 (built into Windows 10/11).
 Windows SmartScreen may warn because the app is not code-signed: More info > Run anyway.
-Developed by Md Mostakim Alam
+Developed by Mostakim Alam
